@@ -1,0 +1,32 @@
+{
+  "hero": {
+    "title1": "Create your own ",
+    "title-span": "cozy",
+    "title2": "space",
+    "description": "Handmade scented candles that will fill your home with warmth and unique aromas. Each candle is a small masterpiece created with love.",
+    "btn-catalog": "View the catalog",
+    "btn-learn-more": "Learn more",
+    "stat-scents": "Unique aromas",
+    "stat-clients": "Satisfied customers",
+    "stat-experience": "Years of experience",
+    "img-alt": "Handmade scented candles",
+    "rating": "Customer reviews"
+  },
+  "about": {
+    "title1": "About the brand",
+    "title2": "Do It Yourself",
+    "description1": "Our brand was born from a love of comfort and a desire to create something special with our own hands. Each candle is the result of careful selection of natural ingredients and a creative approach.",
+    "description2": "We believe that scent has the power to transport us to special moments, create memories, and inspire new achievements. That's why each of our products is created with special attention to detail.",
+    "feature-natural-title": "Natural ingredients",
+    "feature-natural-desc": "Only environmentally friendly components",
+    "feature-handmade-title": "Handicraft",
+    "feature-handmade-desc": "Each candle is created with love",
+    "img-alt": "Candle making process",
+    "production-time-title": "24 hours",
+    "production-time-desc": "Production time"
+  },
+  "catalog":{
+    "title": "Catalog"
+    
+  }
+}
